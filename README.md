@@ -2,6 +2,23 @@
 
 Self-hosted Flatpak repository for MekHQ and related MegaMek applications, built and published via GitHub Actions to GitHub Pages.
 
+> [!WARNING]
+> **Archived (2026-12-05).** This repository is no longer maintained.
+> The MegaMek Team now publishes an official, verified Flathub app,
+> [MegaMek Launcher (`org.megamek.MegaMek`)](https://flathub.org/apps/org.megamek.MegaMek).
+> It installs, updates and starts MegaMek, MekHQ and MegaMekLab. Use it instead:
+>
+> ```bash
+> flatpak install flathub org.megamek.MegaMek
+> ```
+>
+> To remove this repository's build:
+>
+> ```bash
+> flatpak uninstall --user com.megamek.mekhq
+> flatpak remote-delete --user mekhq-repo
+> ```
+
 > **Status:** Testing / pre-release. Not affiliated with the upstream MegaMek project.
 
 ## Quick Install
